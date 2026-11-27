@@ -1,0 +1,184 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Riji — UX/UI Designer & iOS Developer" currentPage="home">
+  <!-- Main content -->
+  <div class="home-content">
+    <div class="hero fade-in">
+      <h1>User Experience designer and iOS developer.</h1>
+    </div>
+
+    <div class="intro fade-in">
+      <p class="intro-greeting">
+        Hi, I'm <a href="/about" class="dotted-link">Riji</a>, a designer and a developer based in Bali, currently learning at
+        <a href="https://developeracademy.apps.binus.ac.id" class="dotted-link" target="_blank" rel="noopener">Apple Developer Academy @BINUS - Bali.</a>
+      </p>
+
+      <p class="intro-body">
+        My work spans
+        <a href="/projects/nookio" class="dotted-link">designing a more comfortable way to meet and work at café</a>,
+        <a href="/projects/solaced" class="dotted-link">designing a gentler first step toward support for teachers</a>,
+        <a href="/projects/not-very-disco" class="dotted-link">bringing disco energy to a reaction game through sound and design</a>,
+        and <a href="/projects/gestura" class="dotted-link">sign-language learning</a>.
+        Across these projects, I've worked on user flows, interface design, UX design, and copywriting.
+        These projects have taught me to question assumptions, explain design choices, and consider what team can realistically deliver.
+      </p>
+
+      <p class="intro-closing">
+        Here, I share those decisions, the work they shaped, and what I learned along the way.
+      </p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="selected-works fade-in">
+      <p class="section-label">Selected works.</p>
+      <ul class="works-list">
+        <li>
+          <a href="/projects/not-very-disco" class="dotted-link">
+            Bringing disco energy to a reaction game through sound and design.
+          </a>
+        </li>
+        <li>
+          <a href="/projects/nookio" class="dotted-link">
+            Designing a more comfortable way to meet and work at café.
+          </a>
+        </li>
+        <li>
+          <a href="/projects/solaced" class="dotted-link">
+            Designing a gentler first step toward support for teachers.
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="writing-section fade-in">
+      <p class="section-label">Writing.</p>
+      <p class="mono coming-soon">COMING SOON!</p>
+    </div>
+
+    <hr class="divider" />
+  </div>
+
+  <!-- Right sidebar: photo -->
+  <div class="sidebar-photo" slot="sidebar">
+    <div class="photo-frame fade-in">
+      <img
+        src="/images/riji-photo.png"
+        alt="Mirror selfie of Riji at Apple Developer Academy"
+        class="photo"
+      />
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .home-content {
+    padding: 0 57px;
+  }
+
+  .hero {
+    padding: 10px 6px;
+    margin-bottom: 32px;
+  }
+
+  .intro {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 0;
+  }
+
+  .intro-greeting {
+    color: #525252;
+    font-size: 15.5px;
+    line-height: 25.58px;
+  }
+
+  .intro-body {
+    color: #525252;
+    font-size: 15.5px;
+    line-height: 25.58px;
+  }
+
+  .intro-closing {
+    color: #525252;
+    font-size: 15.5px;
+    line-height: 25.58px;
+  }
+
+  .selected-works {
+    padding: 0;
+  }
+
+  .works-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 5px;
+  }
+
+  .works-list li {
+    font-size: 15.5px;
+    line-height: normal;
+    color: #000;
+  }
+
+  .writing-section {
+    padding: 0;
+  }
+
+  .coming-soon {
+    color: #000;
+    margin-top: 5px;
+    font-size: 15.5px;
+    line-height: normal;
+  }
+
+  /* Sidebar photo */
+  .sidebar-photo {
+    padding: 59px 20px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .photo-frame {
+    transform: rotate(6.95deg);
+    background: #fff;
+    padding: 9px;
+    border-radius: 2px;
+    box-shadow: 0px 23px 45px -11px rgba(0, 0, 0, 0.25);
+    max-width: 300px;
+  }
+
+  .photo {
+    width: 100%;
+    border-radius: 1px;
+    filter: grayscale(30%);
+    mix-blend-mode: multiply;
+    background: #171717;
+  }
+
+  @media (max-width: 1100px) {
+    .home-content {
+      padding: 0;
+    }
+
+    .hero {
+      padding: 10px 0;
+    }
+
+    .sidebar-photo {
+      display: none;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .home-content {
+      padding: 0;
+    }
+  }
+</style>

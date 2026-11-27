@@ -1,0 +1,55 @@
+---
+import CaseStudyLayout from '../../layouts/CaseStudyLayout.astro';
+---
+
+<CaseStudyLayout
+  title="Atlas"
+  dates="Mar – Jul 2025"
+  role="Designer & Developer (Thesis)"
+  status="Prototype"
+  prevProject={{ slug: 'solaced', title: 'Solaced' }}
+  nextProject={{ slug: 'gestura', title: 'Gestura' }}
+>
+  <section class="fade-in">
+    <h2>The problem</h2>
+    <p>
+      Acute Mountain Sickness (AMS) is a risk for hikers on Indonesian mountains like Mount Sibayak. Atlas explored whether a mobile app could recommend trails based on a hiker's health, experience, and weather conditions — and provide a safety net through fall detection.
+    </p>
+  </section>
+
+  <section class="fade-in">
+    <h2>My role</h2>
+    <p>
+      This was my undergraduate thesis project at Universitas Sumatera Utara. I designed and built both the recommendation prototype and the fall-detection flow, and co-authored a paper presented at ICCAI 2025 (IEEE).
+    </p>
+  </section>
+
+  <div class="image-placeholder fade-in">Screenshots – trail recommendation screen, fall alert flow, SOS fallback</div>
+
+  <section class="fade-in">
+    <h2>How it works</h2>
+    <h3>Trail recommendation</h3>
+    <p>
+      I built a Random Forest prototype using three inputs — health, hiking experience, and weather — with self-authored labels to explore trail recommendations related to AMS prevention. This was an exploration, not a clinically validated system.
+    </p>
+
+    <h3>Fall-alert escalation</h3>
+    <p>
+      I built and manually tested a fall-alert escalation flow: a 60-second confirmation window, emergency SMS with location, and an audible SOS fallback without cellular service. The flow was designed to avoid false alarms while still being fast enough in a real emergency.
+    </p>
+  </section>
+
+  <section class="fade-in">
+    <h2>Publication</h2>
+    <p>
+      Co-authored and presented: <em>"Mount Sibayak Hiking Trail Recommendation System to Prevent Acute Mountain Sickness with Fall Motion Detection in Climbers"</em> at ICCAI 2025 (IEEE).
+    </p>
+  </section>
+
+  <section class="fade-in">
+    <h2>Status & what I've learned</h2>
+    <p>
+      Atlas remains a prototype. I cannot claim clinical effectiveness, route safety, model accuracy, or reliable emergency response without further testing and evidence. What this project taught me is the gap between "it works in testing" and "it works when someone is actually falling on a mountain" — and the responsibility of being transparent about that gap.
+    </p>
+  </section>
+</CaseStudyLayout>

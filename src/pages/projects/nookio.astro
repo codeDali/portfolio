@@ -1,0 +1,50 @@
+---
+import CaseStudyLayout from '../../layouts/CaseStudyLayout.astro';
+---
+
+<CaseStudyLayout
+  title="Nookio"
+  dates="Jul – Aug 2026"
+  role="Lead UX/UI Designer"
+  status="TestFlight"
+  prevProject={{ slug: 'not-very-disco', title: 'Not Very Disco' }}
+  nextProject={{ slug: 'solaced', title: 'Solaced' }}
+>
+  <section class="fade-in">
+    <h2>The problem</h2>
+    <p>
+      Working from cafés can feel isolating, and finding the right café for focused work involves trial and error. Nookio explores making it easier for people to discover work-friendly cafés and optionally connect with others for co-working sessions.
+    </p>
+  </section>
+
+  <section class="fade-in">
+    <h2>My role</h2>
+    <p>
+      As Lead UX/UI Designer, I led UX design, defined user flows, and wrote in-app copy. I worked closely with the team to shape the product direction and make scope decisions before an upcoming exhibition.
+    </p>
+  </section>
+
+  <div class="image-placeholder fade-in">Screenshots – café discovery, session planning, co-working flow</div>
+
+  <section class="fade-in">
+    <h2>Key decisions & trade-offs</h2>
+    <h3>Prioritising women-only sessions</h3>
+    <p>
+      A female teammate shared her discomfort around working near strangers in cafés. Combined with my own observations, I prioritised women-only sessions as a feature. This wasn't based on a representative research study — it was a response to real feedback from someone on the team and a design bet that felt worth making.
+    </p>
+
+    <h3>Cutting proximity-only discovery</h3>
+    <p>
+      Early designs showed nearby sessions only. I cut this so people could plan sessions at intended destinations — not just what's close. This also helped the team limit engineering scope before the exhibition deadline.
+    </p>
+  </section>
+
+  <div class="image-placeholder fade-in">Screenshots – women-only session toggle, destination-based discovery</div>
+
+  <section class="fade-in">
+    <h2>Status & what I've learned</h2>
+    <p>
+      Nookio is in TestFlight. This project taught me that scope decisions are design decisions — cutting proximity-only discovery wasn't just an engineering convenience, it changed what the product meant to users. It also reinforced that teammate feedback, while not formal research, can surface real needs worth acting on.
+    </p>
+  </section>
+</CaseStudyLayout>

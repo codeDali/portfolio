@@ -1,0 +1,154 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const projects = [
+  {
+    slug: 'not-very-disco',
+    title: 'Not Very Disco',
+    description: 'Bringing disco energy to a reaction game through sound and design.',
+    role: 'Sound Designer & UX/UI Designer',
+    dates: 'Sep 2026 – present',
+  },
+  {
+    slug: 'nookio',
+    title: 'Nookio',
+    description: 'Designing a more comfortable way to meet and work at café.',
+    role: 'Lead UX/UI Designer',
+    dates: 'Jul – Aug 2026',
+  },
+  {
+    slug: 'solaced',
+    title: 'Solaced',
+    description: 'Designing a gentler first step toward support for teachers.',
+    role: 'UX/UI Designer',
+    dates: 'Apr – May 2026',
+  },
+  {
+    slug: 'atlas',
+    title: 'Atlas',
+    description: 'Exploring trail recommendations and fall detection for hiking safety.',
+    role: 'Designer & Developer',
+    dates: 'Mar – Jul 2025',
+  },
+  {
+    slug: 'gestura',
+    title: 'Gestura',
+    description: 'Leading design for a BISINDO sign-language learning app.',
+    role: 'Lead Designer',
+    dates: 'Feb – Jun 2024',
+  },
+];
+---
+
+<BaseLayout title="Projects — Riji" currentPage="projects">
+  <div class="projects-content">
+    <div class="projects-header fade-in">
+      <h1>The works and<br />the why.</h1>
+      <p class="projects-subtitle">
+        A closer look at the apps I've helped shape, the decisions behind them, and what I learned along the way.
+      </p>
+    </div>
+
+    <div class="projects-bar fade-in">
+      <span class="section-label">Projects</span>
+      <a href="/projects" class="dotted-link section-label">see all</a>
+    </div>
+
+    <div class="project-grid">
+      {projects.map((project, i) => (
+        <a href={`/projects/${project.slug}`} class="project-card fade-in" style={`transition-delay: ${i * 0.1}s`}>
+          <div class="project-card-overlay">
+            <span class="project-card-title">{project.title}</span>
+            <span class="project-card-role">{project.role}</span>
+          </div>
+        </a>
+      ))}
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .projects-content {
+    padding: 16px 63px 48px 71px;
+  }
+
+  .projects-header {
+    margin-bottom: 44px;
+  }
+
+  .projects-header h1 {
+    margin-bottom: 12px;
+  }
+
+  .projects-subtitle {
+    font-size: 15.5px;
+    line-height: 25.58px;
+    color: #525252;
+    max-width: 503px;
+  }
+
+  .projects-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 0;
+    margin-bottom: 10px;
+  }
+
+  .project-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .project-card {
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    padding: 24px;
+  }
+
+  .project-card-overlay {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+  }
+
+  .project-card:hover .project-card-overlay {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .project-card-title {
+    font-family: 'Atkinson Hyperlegible', sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    color: #111;
+  }
+
+  .project-card-role {
+    font-family: 'Atkinson Hyperlegible Mono', monospace;
+    font-size: 13px;
+    color: #525252;
+  }
+
+  @media (max-width: 1100px) {
+    .projects-content {
+      padding: 16px 0 48px;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .projects-content {
+      padding: 16px 0 32px;
+    }
+
+    .projects-header h1 {
+      font-size: 30px;
+      line-height: 36px;
+    }
+  }
+</style>
