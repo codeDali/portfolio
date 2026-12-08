@@ -4,10 +4,12 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 const projects = [
   {
     slug: 'not-very-disco',
-    title: 'Not Very Disco',
+    title: '(Not) Very Disco',
     description: 'Bringing disco energy to a reaction game through sound and design.',
     role: 'Sound Designer & UX/UI Designer',
-    dates: 'Sep 2026 – present',
+    dates: 'Sep – Dec 2026',
+    cover: '/images/nvd-1.png',
+    coverAlt: '(Not) Very Disco title and gameplay screen',
   },
   {
     slug: 'nookio',
@@ -15,6 +17,8 @@ const projects = [
     description: 'Designing a more comfortable way to meet and work at café.',
     role: 'Lead UX/UI Designer',
     dates: 'Jul – Aug 2026',
+    cover: '/images/nookio-1.png',
+    coverAlt: 'Nookio brand overview and onboarding screen',
   },
   {
     slug: 'solaced',
@@ -56,7 +60,19 @@ const projects = [
 
     <div class="project-grid">
       {projects.map((project, i) => (
-        <a href={`/projects/${project.slug}`} class="project-card fade-in" style={`transition-delay: ${i * 0.1}s`}>
+        <a
+          href={`/projects/${project.slug}`}
+          class={`project-card fade-in${project.cover ? ' has-cover' : ''}`}
+          style={`transition-delay: ${i * 0.1}s`}
+        >
+          {project.cover && (
+            <img
+              src={project.cover}
+              alt={project.coverAlt ?? project.title}
+              class="project-card-cover"
+              loading="lazy"
+            />
+          )}
           <div class="project-card-overlay">
             <span class="project-card-title">{project.title}</span>
             <span class="project-card-role">{project.role}</span>
@@ -108,7 +124,37 @@ const projects = [
     padding: 24px;
   }
 
+  .project-card.has-cover {
+    height: auto;
+    aspect-ratio: 1280 / 832;
+  }
+
+  .project-card-cover {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+  }
+
+  .project-card.has-cover::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0) 55%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 1;
+  }
+
+  .project-card.has-cover:hover::after {
+    opacity: 1;
+  }
+
   .project-card-overlay {
+    position: relative;
+    z-index: 2;
     display: flex;
     flex-direction: column;
     gap: 4px;
@@ -120,6 +166,14 @@ const projects = [
   .project-card:hover .project-card-overlay {
     opacity: 1;
     transform: translateY(0);
+  }
+
+  .project-card.has-cover .project-card-title {
+    color: #fff;
+  }
+
+  .project-card.has-cover .project-card-role {
+    color: rgba(255, 255, 255, 0.85);
   }
 
   .project-card-title {

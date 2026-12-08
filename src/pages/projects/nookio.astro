@@ -7,6 +7,8 @@ import CaseStudyLayout from '../../layouts/CaseStudyLayout.astro';
   dates="Jul – Aug 2026"
   role="Lead UX/UI Designer"
   status="TestFlight"
+  cover="/images/nookio-1.png"
+  coverAlt="Nookio brand overview and onboarding screen"
   prevProject={{ slug: 'not-very-disco', title: 'Not Very Disco' }}
   nextProject={{ slug: 'solaced', title: 'Solaced' }}
 >
@@ -24,7 +26,12 @@ import CaseStudyLayout from '../../layouts/CaseStudyLayout.astro';
     </p>
   </section>
 
-  <div class="image-placeholder fade-in">Screenshots – café discovery, session planning, co-working flow</div>
+  <img
+    src="/images/nookio-2.png"
+    alt="Nookio WFC vibe selection, café map discovery, and session invitation flow"
+    class="case-image fade-in"
+    loading="lazy"
+  />
 
   <section class="fade-in">
     <h2>Key decisions & trade-offs</h2>
@@ -39,7 +46,12 @@ import CaseStudyLayout from '../../layouts/CaseStudyLayout.astro';
     </p>
   </section>
 
-  <div class="image-placeholder fade-in">Screenshots – women-only session toggle, destination-based discovery</div>
+  <img
+    src="/images/nookio-3.png"
+    alt="Nookio gender selection and women-only session toggle"
+    class="case-image fade-in"
+    loading="lazy"
+  />
 
   <section class="fade-in">
     <h2>Status & what I've learned</h2>

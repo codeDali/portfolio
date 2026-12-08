@@ -3,10 +3,12 @@ import CaseStudyLayout from '../../layouts/CaseStudyLayout.astro';
 ---
 
 <CaseStudyLayout
-  title="Not Very Disco"
-  dates="Sep 2026 – present"
+  title="(Not) Very Disco"
+  dates="Sep – Dec 2026"
   role="Sound Designer & UX/UI Designer"
-  status="TestFlight (in progress)"
+  status="TestFlight"
+  cover="/images/nvd-1.png"
+  coverAlt="(Not) Very Disco title and gameplay screen"
   prevProject={{ slug: 'gestura', title: 'Gestura' }}
   nextProject={{ slug: 'nookio', title: 'Nookio' }}
 >
@@ -24,7 +26,12 @@ import CaseStudyLayout from '../../layouts/CaseStudyLayout.astro';
     </p>
   </section>
 
-  <div class="image-placeholder fade-in">Screenshots – tutorial flow, game screens, score review</div>
+  <img
+    src="/images/nvd-2.png"
+    alt="(Not) Very Disco tutorial flow and leaderboard screen"
+    class="case-image fade-in"
+    loading="lazy"
+  />
 
   <section class="fade-in">
     <h2>Key decisions</h2>

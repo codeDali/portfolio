@@ -4,11 +4,13 @@ interface Props {
   dates: string;
   role: string;
   status?: string;
+  cover?: string;
+  coverAlt?: string;
   prevProject?: { slug: string; title: string };
   nextProject?: { slug: string; title: string };
 }
 
-const { title, dates, role, status, prevProject, nextProject } = Astro.props;
+const { title, dates, role, status, cover, coverAlt, prevProject, nextProject } = Astro.props;
 
 import BaseLayout from '../layouts/BaseLayout.astro';
 ---
@@ -25,9 +27,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     </header>
 
     <div class="case-hero fade-in">
-      <div class="project-card hero-image">
-        <!-- Placeholder for project hero image -->
-      </div>
+      {cover ? (
+        <img src={cover} alt={coverAlt ?? title} class="hero-cover" />
+      ) : (
+        <div class="project-card hero-image">
+          <!-- Placeholder for project hero image -->
+        </div>
+      )}
     </div>
 
     <div class="case-body">
@@ -94,6 +100,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     height: 466px;
   }
 
+  .hero-cover {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    border: 1px solid #e5e5e5;
+  }
+
   .case-body {
     display: flex;
     flex-direction: column;
@@ -138,6 +152,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     color: #a3a3a3;
     font-family: 'Atkinson Hyperlegible Mono', monospace;
     font-size: 13px;
+  }
+
+  .case-body :global(.case-image) {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    border: 1px solid #e5e5e5;
   }
 
   .case-nav {
