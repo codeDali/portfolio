@@ -20,7 +20,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <a href="/projects/nookio" class="dotted-link">designing a more comfortable way to meet and work at café</a>,
         <a href="/projects/solaced" class="dotted-link">designing a gentler first step toward support for teachers</a>,
         <a href="/projects/not-very-disco" class="dotted-link">bringing disco energy to a reaction game through sound and design</a>,
-        and <a href="/projects/gestura" class="dotted-link">sign-language learning</a>.
+        and sign-language learning.
         Across these projects, I've worked on user flows, interface design, UX design, and copywriting.
         These projects have taught me to question assumptions, explain design choices, and consider what team can realistically deliver.
       </p>
@@ -49,6 +49,25 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <a href="/projects/solaced" class="dotted-link">
             Designing a gentler first step toward support for teachers.
           </a>
+        </li>
+      </ul>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="publication-section fade-in">
+      <p class="section-label">Publication.</p>
+      <ul class="works-list">
+        <li>
+          <a
+            href="https://ieeexplore.ieee.org/document/11279456"
+            class="dotted-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Mount Sibayak Hiking Trail Recommendation System to Prevent Acute Mountain Sickness with Fall Motion Detection in Climbers
+          </a>
+          <span class="pub-venue"> · IEEE Xplore</span>
         </li>
       </ul>
     </div>
@@ -129,6 +148,16 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
   .writing-section {
     padding: 0;
+  }
+
+  .publication-section {
+    padding: 0;
+  }
+
+  .pub-venue {
+    font-family: 'Atkinson Hyperlegible Mono', monospace;
+    font-size: 13px;
+    color: #525252;
   }
 
   .coming-soon {

@@ -3,11 +3,26 @@
 
 <footer class="footer">
   <div class="footer-content">
-    <p class="footer-name">Rizky Alpariji (Riji)</p>
-    <div class="footer-links">
-      <a href="mailto:placeholder@email.com" class="dotted-link">Email</a>
-      <a href="#" class="dotted-link">LinkedIn</a>
-      <a href="#" class="dotted-link">GitHub</a>
+    <div class="footer-top">
+      <p class="footer-name">Rizky Alpariji (Riji)</p>
+      <div class="footer-links">
+        <a
+          href="https://www.linkedin.com/in/rijiii/"
+          class="dotted-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LinkedIn
+        </a>
+        <a
+          href="https://github.com/codeDali"
+          class="dotted-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
+      </div>
     </div>
     <p class="footer-copyright">&copy; 2026 Riji. All rights reserved.</p>
   </div>
@@ -15,9 +30,10 @@
 
 <style>
   .footer {
-    background-color: #8c8c8c;
-    padding: 60px 40px;
-    color: #fff;
+    background-color: #fafafa;
+    border-top: 1px solid #e5e5e5;
+    padding: 48px 40px;
+    color: #525252;
     grid-column: 1 / -1;
   }
 
@@ -26,36 +42,45 @@
     margin-left: 382px;
   }
 
+  .footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+
   .footer-name {
     font-family: 'Atkinson Hyperlegible', sans-serif;
     font-weight: 700;
-    font-size: 18px;
-    color: #fff;
-    margin-bottom: 12px;
+    font-size: 16px;
+    color: #111;
     text-align: left;
   }
 
   .footer-links {
     display: flex;
     gap: 20px;
-    margin-bottom: 24px;
   }
 
   .footer-links a {
-    color: #fff;
+    color: #111;
     font-family: 'Atkinson Hyperlegible Mono', monospace;
-    font-size: 14px;
+    font-size: 13.5px;
     text-decoration: underline;
     text-decoration-style: dotted;
+    text-underline-position: from-font;
   }
 
   .footer-links a:hover {
-    color: #e5e5e5;
+    color: #525252;
   }
 
   .footer-copyright {
-    font-size: 13px;
-    color: #d4d4d4;
+    font-family: 'Atkinson Hyperlegible Mono', monospace;
+    font-size: 12.5px;
+    color: #737373;
     text-align: left;
   }
 
@@ -67,7 +92,7 @@
 
   @media (max-width: 600px) {
     .footer {
-      padding: 40px 16px;
+      padding: 36px 16px;
     }
   }
 </style>
